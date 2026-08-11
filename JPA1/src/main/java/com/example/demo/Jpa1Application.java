@@ -14,12 +14,6 @@ import com.example.demo.services.StudentServiceImpl;
 @SpringBootApplication
 public class Jpa1Application {
 
-	private final StudentRepository studentRepository;
-
-	Jpa1Application(StudentRepository studentRepository) {
-		this.studentRepository = studentRepository;
-	}
-
 	public static void main(String[] args) {
 		ApplicationContext context = SpringApplication.run(Jpa1Application.class, args);
 		StudentService stdservice = context.getBean(StudentService.class);
